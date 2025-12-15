@@ -1,0 +1,88 @@
+body {
+    font-family: 'Times New Roman', serif; /* Классический шрифт */
+    margin: 0;
+    padding: 0;
+    background-color: #f7f3e8; /* Очень светлый бежевый/кремовый фон */
+    color: #383838;
+    line-height: 1.7; /* Увеличиваем интервал для элегантности */
+}
+
+header {
+    background-color: #3e2723; /* Темный коричневый/кофе */
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3em;
+    letter-spacing: 1.5px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Стили для изображения (портрета) */
+.portrait {
+    width: 220px;       
+    height: 220px;      
+    border-radius: 50%; /* Круглый портрет */
+    object-fit: cover;  
+    margin-top: 15px;   
+    margin-bottom: 5px;
+    border: 5px solid #a1887f; /* Серо-коричневая рамка */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.6); 
+}
+
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 30px 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+}
+
+.info-block {
+    margin-bottom: 35px;
+    padding: 25px;
+    border-left: 6px solid #1b5e20; /* Темно-зеленый (цвет Ясной Поляны) акцент */
+    background-color: #fffafa;
+    border-radius: 8px;
+}
+
+.info-block h2 {
+    color: #3e2723; /* Коричневый акцент */
+    margin-top: 0;
+    font-size: 2em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    background-color: #3e2723; 
+    color: #fff;
+    margin-top: 50px;
+    font-size: 1em;
+    border-top: 1px solid #a1887f; /* Серо-коричневая линия */
+}
+
+.creator-info {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #a1887f; /* Серо-коричневый */
+}
+
+/* Медиа-запрос для адаптивности */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+}
